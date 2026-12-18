@@ -1,0 +1,14 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local draft manuscript (remove this line if you want to publish the PDF in this repo)
+Embodied_RSI___10_page_English___Full_Chinese.pdf
