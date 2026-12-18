@@ -9,7 +9,7 @@
 [![Total Papers](https://img.shields.io/badge/Total_References-114-2f855a?style=flat-square)](#contents)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-d69e2e?style=flat-square)](CONTRIBUTING.md)
 
-[English](README.md) | [简体中文](README_zh.md)
+**[English](README.md)** | [简体中文](README_zh.md)
 
 <img src="assets/fig1_overview.jpg" alt="Embodied RSI as a route to scaling" width="95%" />
 

@@ -9,7 +9,7 @@
 [![文献总数](https://img.shields.io/badge/参考文献总数-114篇-2f855a?style=flat-square)](#目录)
 [![欢迎 PR](https://img.shields.io/badge/PRs-Welcome-d69e2e?style=flat-square)](CONTRIBUTING.md)
 
-[English](README.md) | [简体中文](README_zh.md)
+[English](README.md) | **[简体中文](README_zh.md)**
 
 <img src="assets/fig1_overview.jpg" alt="具身递归自改进作为规模化扩展路径" width="95%" />
 
